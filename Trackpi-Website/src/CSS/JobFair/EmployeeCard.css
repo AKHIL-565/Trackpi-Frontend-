@@ -1,0 +1,9 @@
+.jobfair-bg {
+    background-image: url("/assets/images/JobfairBg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-position: center;
+    
+} 
+

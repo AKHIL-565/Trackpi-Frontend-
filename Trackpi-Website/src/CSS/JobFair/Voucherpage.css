@@ -1,0 +1,352 @@
+/* Ensure full-width layout */
+.jobfair-container {
+  width: 100vw;
+  overflow-x: hidden; /* Prevent any horizontal overflow */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Apply box-sizing universally */
+}
+
+/* Center content */
+.main-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.selected-counter {
+  font-size: 5px; /* Equivalent to text-lg in Tailwind */
+  font-weight: bold;
+  color: #000000; /* Equivalent to text-black-700 in Tailwind */
+  white-space: nowrap;
+  margin-top: 0.5rem; /* Equivalent to mt-2 in Tailwind */
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+
+}
+
+
+.cardbody {
+  width: 100%;
+  max-width: 2000px;
+  padding-top: 20px; /* Adjust top padding as needed */
+  padding-bottom: 20px;
+}
+
+/* Choose section text */
+.choose {
+  
+  text-align: center;
+  font-size: 1.4rem; /* Default size for desktop */
+  
+  color: black;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+ 
+}
+
+/* Special section */
+.special {
+  width: 80%;
+  margin-left: 150px;
+}
+
+/* Gray background for div */
+.gray-background {
+  background-color: rgba(10, 10, 10, 0.2);
+  width: 100%;
+  margin: 0 auto;
+  padding: 70px;
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+/* Grid Layout for Cards (desktop view) */
+.cardlevel {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Two cards per row on desktop */
+  gap: 20px;
+  width: 100%; /* Ensure grid fills the available space */
+  justify-content: center; /* Center the cards in the grid */
+  align-items: center;
+  margin-top: 30px;
+}
+.blurred {
+  opacity: 0.5;
+  pointer-events: none;
+  filter: blur(2px);
+  transition: all 0.3s ease;
+}
+
+
+@media (min-width: 701px) and (max-width: 1000px){
+ .cardbo{
+  margin-bottom: 1px;
+ }
+ .gray-background{
+  margin-top: 2px;
+ }
+
+}
+
+/* Increase card height for desktop view */
+@media (min-width: 1001px) {
+  .tool-card {
+    height: 240px;
+    width: 600px; /* Increased height for desktop view */
+  }
+  .selected-counter {
+    font-size: 1.5rem; /* Equivalent to text-xl in Tailwind */
+    margin-top: 0; /* Equivalent to sm:mt-0 in Tailwind */
+    width: auto; /* Equivalent to sm:w-auto in Tailwind */
+  }
+}
+
+/* Mobile View Adjustments */
+@media (max-width: 700px) {
+  .gray-background {
+    width: 100%; /* Set to 100% minus side margins */
+    margin: 0 10px;
+    box-sizing: border-box;
+    
+    padding: 20px;
+  }
+  .cardbody {
+    width: 110%; /* Adjust this value as needed */
+    max-width: 85%;
+     /* Ensure it doesn't exceed the screen width */
+  }
+  .excl{
+    width: 300px;
+  }
+  .exclu{
+    margin-inline-start: 0%;
+    margin-bottom: 10px;
+  }
+  .cardbo{
+    width: 100%;
+    max-width: 115%; /* Ensure it doesn't exceed the screen width */
+    margin: 0 auto; 
+    margin-bottom: 5px !important;
+   
+  }
+  .cargrid{
+    width: 600px;
+    border: 2px solid black;
+  }
+  .choose {
+    font-size: .7rem; /* Smaller font size for mobile */
+    line-height: 1; /* Adjust line height for better readability */
+  }
+  
+  .chooseh {
+    font-size: 1.5rem;
+     /* Smaller font size for mobile headings */
+  }
+  .spec{
+    width: 340px;
+    margin-bottom: 1px;
+    font-size: 15px;
+  }
+  .selected-counter {
+    font-size: .7rem; /* Equivalent to text-xl in Tailwind */
+    margin-left: 250px; /* Equivalent to sm:mt-0 in Tailwind */
+    width: auto;
+       
+  }
+  .vouch{
+    width: 280px;
+    height: 100px;
+    /* border: 2px solid red; */
+    margin-right: 5px;
+  }
+  .vs{
+    /* border: 2px solid red; */
+    width: 320px;
+    margin-left: 8px;
+    
+  }
+  .vse{
+    border-radius: 10px;
+    width: 350px;
+  }
+  .flex-col-mobile {
+    flex-direction: column;
+  }
+  .mt-2-mobile {
+    margin-top: 0.5rem;
+  }
+  .cardlevel {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+    margin-left: 15px;
+    width: 280px;
+    justify-content: center; /* Center the grid horizontally */
+    align-items: center; /* Center the grid vertically */
+    
+  }
+
+  /* Updated card styling for mobile */
+  .tool-card {
+    width: 140px;
+    height: 140px; /* Reduced height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    padding: 2px;
+    gap:0px;
+    box-sizing: border-box;
+    
+   
+  }
+  .apps{
+    width: 297px;
+   justify-content: center;
+   align-items: center;
+   margin-right: 5px;
+   margin-top: 20px;
+  
+  }
+  .don{
+    width: 350px;
+    margin-left: 70px;
+  }
+  .regi{
+   
+    width: 360px;
+    margin-left: 10px;
+  }
+  .arr{
+    
+    gap:20px
+  }
+  .voucher-container{
+    margin-top: 60px !important;
+  }
+
+  /* Reduce logo size for mobile */
+  .logocon {
+    width: 25px; /* Smaller logo */
+    height: 25px;
+    margin-bottom: 2px;
+    margin-top: 9px;
+    margin-left: 16px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+  }
+ 
+  .tool-card .logo-container img {
+    width: 60%; /* Shrink logo image */
+    height: 60%;
+    object-fit: contain;
+  }
+  .tool-card h1 {
+    font-size: 12px;
+    margin-top: 10px;
+    width: 72px; /* Smaller font size for mobile */
+  }
+
+  /* Adjust text size and reduce gaps inside the card */
+ 
+
+  .tool-card h4 {
+    font-size: 0.675rem;
+    width: 130px;
+    line-height: .1;
+  }
+
+  .tool-card p {
+    font-size: 0.65rem;
+   
+    text-align: center;
+    line-height: 1;
+  }
+
+  .tool-card .mt-2 {
+    margin-top: 0;
+  }
+  .tool-card .logo-container {
+    width: 20px;
+    height: 20px;
+  }
+
+  .tool-card .logo-container img {
+    width: 90%;
+    height: 90%;
+  }
+
+  .tool-card .info-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .tool-card .info-icon span {
+    font-size: 0.65rem;
+  }
+  .tool-card .flex.justify-start {
+    margin-left: 0.5rem; /* Shift content slightly to the left */
+  }
+
+  .tool-card .mt-2.flex-grow {
+    margin-left: 0.5rem; /* Shift content slightly to the left */
+  }
+  input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+  }
+  label {
+    white-space: normal; /* Allow text to wrap */
+    word-break: break-word; /* Break long words if necessary */
+  }
+
+  /* Adjust spacing for mobile */
+  .space-y-4 {
+    gap: 12px; /* Reduce gap between checkboxes */
+  }
+
+  /* Ensure checkboxes and labels align properly */
+  .flex.items-start {
+    align-items: flex-start; /* Align items to the top */
+  }
+  /* Reduce label text size for mobile */
+  .text-lg {
+    font-size: 14px;
+  }
+}
+
+/* Default Logo & Title Section - Desktop */
+.tool-card .logo-container {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 5px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.tool-card .logo-container img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+
+.page-indicator {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+
+  padding: 6px 12px;
+  border-radius: 8px;
+ 
+  width: fit-content;
+  margin-left: auto; /* Pushes it to the right */
+  margin-top: 10px; /* Adds spacing below the button */
+}

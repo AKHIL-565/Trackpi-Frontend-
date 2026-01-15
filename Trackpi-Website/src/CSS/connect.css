@@ -1,0 +1,167 @@
+.connectusForm .mobdiv {
+    height: 60px;
+    padding: 0 20px;
+    font-size: 22px;
+    color: #0a0a0a !important;
+}
+.connectusForm .selectConnect {
+    height: 60px;
+    padding: 0 20px;
+    font-size: 20px;
+    color: rgba(10, 10, 10, 0.8);
+}
+.connectusForm .mobdiv::placeholder {
+    height: 60px;
+    font-size: 20px;
+    color: rgba(10, 10, 10, 0.8);
+}
+.connectusForm .selectConnectFont {
+    font-size: 22px;
+    height: 60px;
+    padding: 0 20px;
+    color: #0a0a0a !important;
+}
+
+@media (max-width: 1024px) {
+    .connectusForm .selectConnectFont {
+        font-size: 17px;
+        height: 50px;
+        padding: 0 15px;
+    }
+    .connectusForm .selectConnect {
+        height: 50px;
+        padding: 0 15px;
+        font-size: 15px;
+    }
+    .connectusForm .mobdiv::placeholder {
+        font-size: 15px !important;
+    }
+    .connectusForm .mobdiv {
+        height: 50px;
+        padding: 0 15px !;
+        border-radius: 10px !important;
+        font-size: 17px !important;
+    }
+}
+@media (max-width: 640px) {
+    .connectusForm .selectConnectFont {
+        font-size: 12px !important;
+        padding: 0 10px !important ;
+        height: 40px !important;
+    }
+    .connectusForm .selectConnect {
+        height: 40px !important;
+        padding: 0 10px !important;
+        font-size: 10px !important;
+    }
+    .connectusForm .mobdiv::placeholder {
+        font-size: 10px !important;
+    }
+    .connectusForm .mobdiv {
+        height: 40px !important;
+        padding: 0 10px;
+        border-radius: 10px !important;
+        font-size: 12px !important;
+    }
+    .connectusForm {
+        font-size: 10px !important;
+    }
+    .connectusForm .mobdiv::placeholder {
+        font-size: 10px !important;
+    }
+}
+@media (max-width: 768px) {
+    .contact {
+        color: #ff9d00;
+    }
+    .letter {
+        font-size: 25px;
+    }
+
+    .but {
+        color: white;
+
+        border-radius: 10px;
+    }
+    .place {
+        border-radius: 10px !important;
+        border-color: 0px solid gray !important;
+    }
+    .card1 {
+        height: 140px !important;
+        width: 300px;
+    }
+    .sectionn {
+        padding: 10px !important;
+    }
+    .rw {
+        margin-top: 2px;
+    }
+    @keyframes spin {
+        0% {
+            transform: rotate(0deg);
+        }
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+}
+
+.fixed-card {
+    color: linear-gradient(90deg, #ff9d00 0%, #ffc100 50%, #ff9d00 100%) !important;
+    background: linear-gradient(90deg, #ff9d00 0%, #ffc100 50%, #ff9d00 100%) !important;
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.icon {
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.redSelect {
+    background-color: #f5cf10;
+}
+
+.first {
+    display: flex;
+    flex-direction: column;
+}
+.bb {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.cards {
+    width: 100%;
+    display: flex;
+    border-radius: 7px !important;
+    gap: 20px;
+}
+.icon-color {
+    color: linear-gradient(90deg, #ff9d00 0%, #ffc100 50%, #ff9d00 100%) !important;
+}
+.card1 {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(90deg, #ff9d00 0%, #ffc100 50%, #ff9d00 100%) !important;
+
+    color: black !important;
+    border-radius: 7px !important;
+}
+
+@media (max-width: 300px) {
+    .KeyBenefitFirstDiv .containerThree {
+        width: 100%;
+    }
+}
+@media (max-width: 350px) {
+    .KeyBenefitFirstDiv1 .containerThree {
+        width: 100%;
+    }
+}

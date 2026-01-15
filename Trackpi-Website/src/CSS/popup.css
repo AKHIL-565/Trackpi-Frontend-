@@ -1,0 +1,204 @@
+.popupForm input,.popupForm select, .popupForm textarea{
+  margin: auto;
+  width: 100%;
+  /* box-shadow: 2px 2px 4px 0 #0A0A0A33, -2px 1px 4px 0 #0A0A0A33; */
+  border-radius: 10px;
+  outline: none;
+  resize: none;
+  color: black;
+}
+.popupForm textarea{
+min-height: 70px;
+}
+.popupForm .selectForPopup button{
+  width: 100%;
+  box-shadow: 2px 2px 4px 0 #0A0A0A33, -2px 1px 4px 0 #0A0A0A33,0px -2px 4px 0 #0A0A0A33;
+
+}
+.popupForm input::placeholder, .popupForm textarea::placeholder , .popupForm .selectFormPlaceholder{
+  color: gray;
+  font-weight: 400;
+}
+.custom-modal .modal-content {
+  border-radius: 20px !important; 
+  max-height: 100vh;
+  height: max-content;
+  max-width: 624px;
+  overflow-y: auto;
+  margin: auto !important;
+}
+.custom-modal .modal-content::-webkit-scrollbar {
+  display: none;
+}
+.custom-modal {
+  scroll-behavior: smooth;
+  margin: auto !important;
+  height: 100vh;
+}
+
+.popupForm input::-webkit-outer-spin-button,
+.popupForm input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.popupForm  select option{
+  width: 200px !important;
+}
+@media (max-width: 576px) {
+  .custom-modal{
+      width: 85% !important;
+      margin: auto !important;
+  }
+}
+.popupForm ul {
+  margin: 0 ;
+  padding: 0 !important;
+  list-style: none ; 
+}
+
+
+
+.popupPhoneInput .react-tel-input input {
+  width: 100% !important;
+  height: 40px !important;
+  border-radius: 10px !important;
+  outline: none !important;
+  font-size: 14px;
+  box-shadow: 2px 2px 4px 0 #0A0A0A33, -2px 1px 4px 0 #0A0A0A33 ;
+
+}
+.popupPhoneInput .react-tel-input .country-list .search input{
+  width: auto !important;
+  height: auto !important;
+  border-radius: 5px !important;
+}
+
+@media (max-width: 1280px) {
+  .popupPhoneInput .react-tel-input input {
+  height: 32px !important;
+  font-size: 13px;
+}
+}
+@media (max-width: 1024px) {
+  .popupPhoneInput .react-tel-input input {
+  height: 35px !important;
+  font-size: 12px;
+}
+}
+@media (max-width: 768px) {
+  .popupPhoneInput .react-tel-input input {
+  height: 37px !important;
+  font-size: 11px;
+}
+}
+@media (max-width: 640px) {
+.popupPhoneInput .react-tel-input input {
+  height: 30px !important;
+  font-size: 10px;
+}
+.popupPhoneInput .react-tel-input .country-list .search input{
+  border-radius: 5px !important;
+
+}
+  .popupPhoneInput .react-tel-input .country-list{
+  font-size: 10px;
+}
+}
+
+.connectPhoneInputs {
+  width: 100% !important;
+  max-width: 712px;
+  margin: auto;
+  }
+  .connectPhoneInputs .react-tel-input .country-list .search input{
+    width: auto !important;
+    height: auto !important;
+
+  }
+.connectPhoneInputs .react-tel-input input {
+  width: 100% !important;
+  max-width: 712px;
+  height: 60px !important;
+  border-radius: 5px !important;
+  font-size: 22px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.74) !important;
+}
+
+
+
+@media (max-width: 640px) {
+  .connectPhoneInputs .react-tel-input .form-control {
+      border-radius: 10px !important;
+      height: 40px !important;
+      font-size: 12px;
+  }
+  .connectPhoneInputs .react-tel-input .country-list .search input{
+    border-radius: 5px !important;
+
+  }
+  }
+@media (max-width: 1024px) {
+  .connectPhoneInputs .react-tel-input input {
+      border-radius: 10px !important;
+      height: 50px !important;
+      font-size: 17px;
+  }
+  }
+  @media (min-width: 1024px) {
+
+    #linkedIn-tooltip, #youtube-tooltip, #quora-tooltip, #medium-tooltip, #facebook-tooltip, #blogger-tooltip, #instagram-tooltip {
+        background-color: transparent;
+        color: #0a0a0a;
+        font-weight: 300;
+        padding: 0;
+        z-index: 1100 !important;
+    }
+    }
+    @media (max-width: 1023px) {
+    
+    #linkedIn-tooltip, #youtube-tooltip, #quora-tooltip, #medium-tooltip, #facebook-tooltip, #blogger-tooltip, #instagram-tooltip {
+        display: none;
+    }
+    }
+    
+/* Make tooltips appear above modal for all screen sizes */
+
+#linkedin-tooltip, 
+#youtube-tooltip, 
+#quora-tooltip, 
+#medium-tooltip, 
+#facebook-tooltip, 
+#blogger-tooltip, 
+#instagram-tooltip,
+.react-tooltip {
+background-color: transparent !important;
+color: #0a0a0a !important;
+font-weight: 300 !important;
+padding: 4px 8px !important;
+z-index: 1100 !important;
+opacity: 1 !important;
+border: none !important;
+box-shadow: none !important;
+/* Remove any margins that might be creating space */
+margin: 0 !important;
+/* Disable any transforms that might be applied */
+transform: translateY(-10px) !important; /* Move tooltip up by 10px */
+/* Make sure there's no outline */
+outline: none !important;
+/* Remove any border radius */
+border-radius: 0 !important;
+}
+/* Set proper z-index for Bootstrap's modal backdrop and content */
+.modal-backdrop {
+z-index: 1040 !important;
+}
+
+.modal-content {
+z-index: 1050 !important;
+}
+
+/* For the custom modal class you're using */
+.custom-modal {
+z-index: 1050 !important; /* Make sure this is lower than tooltip z-index */
+}

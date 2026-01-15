@@ -1,0 +1,124 @@
+.table-wrapper table {
+    border: 0.5px solid #939393;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    border-collapse: separate;
+}
+.table-wrapper table td,
+.table-wrapper table th {
+    padding: 10px 0;
+    border-right: 0.5px solid #939393;
+}
+.table-wrapper table td:last-child,
+.table-wrapper table th:last-child {
+    padding: 10px 0;
+    border-right: 0;
+}
+
+.table-wrapper table th {
+    padding: 10px 0;
+    border-bottom: 0.5px solid #939393;
+}
+.projectManagement table th {
+    font-size: 18px;
+}
+.projectManagement table td {
+    font-size: 16px;
+}
+.projectDetailsBorderDiv {
+    border: 0.5px solid #0a0a0a;
+    padding: 15px;
+    border-radius: 10px;
+}
+.projectDetailsDocument {
+    border-radius: 10px;
+    overflow: hidden;
+}
+.projectManagement tbody {
+    border: 1px black solid;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    border-collapse: separate;
+}
+
+/* dtv */
+.widthFirstTable {
+    width: 7%;
+}
+.widthCommonTable {
+    width: 15.5%;
+}
+.formTable .tableHeaderForm {
+    border-bottom: 1.5px solid #0a0a0a;
+}
+.formTable .tableHeaderForm div,
+.formTable .tableContentForm div {
+    border-left: 1.5px solid #0a0a0a;
+}
+.formTable .tableHeaderForm div:last-child,
+.formTable .tableContentForm div:last-child {
+    border-right: 1.5px solid #0a0a0a;
+}
+.formTable .tableHeaderForm div:last-child {
+    border-radius: 0 8px 0 0;
+    border-top: 1.5px solid #0a0a0a;
+}
+.formTable .tableHeaderForm div:first-child {
+    border-radius: 8px 0 0 0;
+    border-top: 1.5px solid #0a0a0a;
+}
+.formTable .tableHeaderForm .widthCommonTable:not(:last-child) {
+    border-top: 1.5px solid #0a0a0a;
+}
+.formTable .tableContentForm:last-child div:first-child {
+    border-bottom: 1.5px solid #0a0a0a;
+    border-radius: 0 0 0 8px;
+}
+.formTable .tableContentForm:last-child div:last-child {
+    border-bottom: 1.5px solid #0a0a0a;
+    border-radius: 0 0 8px 0;
+}
+.formTable .tableContentForm:last-child .widthCommonTable:not(:last-child) {
+    border-bottom: 1.5px solid #0a0a0a;
+}
+.formTable .tableHeaderForm div {
+    min-height: 66px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5px;
+}
+.formTable .tableContentForm div {
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5px;
+}
+
+/* table */
+.projectManagement table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+.projectManagement table thead th:first-child {
+    width: 5.2% !important;
+}
+
+.projectManagement table thead th:not(:first-child) {
+    width: 15.8% !important;
+}
+
+.projectManagement table tbody td:first-child {
+    width: 5.2% !important;
+}
+.projectManagement table tbody tr td:not(:first-child, :last-child) {
+    width: 15.8% !important;
+}
+.projectManagement table {
+    word-wrap: break-word !important;
+    white-space: normal !important;
+}

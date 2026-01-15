@@ -1,0 +1,385 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    transition: transform 2s ease, opacity 2s ease;
+}
+
+.navbar .navbar-toggler {
+    border: none !important;
+    outline: none !important;
+}
+
+.navbar .navbar-toggler:focus,
+.navbar .navbar-toggler:active {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none;
+}
+
+.navbar img {
+    width: 112px;
+}
+
+@media (max-width: 640px) {
+    .navbar img {
+        width: 40px;
+    }
+}
+
+@media (max-width: 992px) {
+    .navbar img {
+        width: 60px;
+    }
+}
+
+@media (max-width: 1280px) {
+    .navbar img {
+        width: 80px;
+    }
+    .navbar {
+        height: 70px;
+    }
+    .topBg {
+        height: 71px;
+        background-color: rgba(10, 10, 10, 0.8);
+        position: absolute;
+        top: 0;
+    }
+}
+
+.navbar.hidden {
+    transform: translateY(-100%);
+    opacity: 0;
+}
+
+.navbar.visible {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* Dropdown Styling */
+.navbar .dropdown-menu,
+.custom-dropdown .dropdown-menu {
+    background-color: rgba(255, 255, 255, 0.8) !important;
+    box-shadow: none;
+    margin: 0;
+}
+
+@media (max-width: 992px) {
+    .navbar .dropdown-menu,
+    .custom-dropdown .dropdown-menu {
+        background-color: rgb(255, 255, 255, 0.5) !important;
+        color: white;
+        border: none;
+    }
+    .navbar-nav {
+        background-color: rgba(10, 10, 10, 0.8);
+    }
+}
+
+.custom-dropdown .dropdown-item {
+    font-weight: 600;
+    color: #0a0a0a;
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background-color: #ffc100;
+}
+
+#navlink + .dropdown-menu .dropdown-toggle:first-of-type,
+#navlink + .dropdown-menu .dropdown-item {
+    color: #0a0a0a;
+    font-weight: 600;
+    text-align: center;
+}
+
+#navlink + .dropdown-menu .dropdown-toggle:first-of-type:hover,
+#navlink + .dropdown-menu .dropdown-item:hover {
+    background-color: #ffc107;
+    color: #0a0a0a;
+}
+
+/* Navbar Links */
+#navlink {
+    position: relative;
+    text-decoration: none;
+    transition: transform 0.3s ease, font-size 0.3s ease;
+    color: white;
+    width: max-content;
+    padding: auto;
+    margin: 4px;
+}
+
+#navlink:hover {
+    color: #ffc100;
+}
+
+#navlink::before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: calc(100% - 15px);
+    margin: auto;
+    height: 2px;
+    bottom: 0;
+    background-color: #f5cf10;
+    transform: scaleX(0);
+    transition: transform 0.5s ease;
+}
+
+#navlink:hover::before {
+    transform: scaleX(1);
+}
+
+#navlink.active,
+.dropdown.active {
+    color: #ffc100;
+    font-weight: bold;
+}
+
+#navlink.active::before,
+.dropdown.active::before {
+    transform: scaleX(1);
+}
+
+/* Dropdown Menu Behavior */
+.dropdown-menu .nav-link {
+    color: inherit;
+    transition: color 0.3s ease, font-size 0.3s ease;
+}
+
+.dropdown-menu .nav-link:hover {
+    color: #ffc100;
+}
+
+.dropdown-menu .nav-link.active {
+    color: #ffc100;
+    font-weight: bold;
+}
+
+@media (max-width: 640px) {
+    .navbar,
+    .navbar .container-fluid {
+        height: 50px !important;
+    }
+    .navbar .container-fluid img {
+        height: 30px !important;
+        width: 50px !important;
+    }
+    .navbar .navbar-toggler-icon {
+        height: 25px;
+        width: 25px;
+    }
+    .navbar {
+        padding: 0 !important;
+    }
+}
+
+@media (max-width: 992px) {
+    #navlink {
+        margin: auto;
+        font-size: 12px;
+        padding: 4px;
+    }
+    #navlink::before {
+        width: 100%;
+    }
+    .dropdown-menu .dropdown-item,
+    .dropdown-menu .dropdown-toggle {
+        margin: auto;
+        font-size: 12px !important;
+        padding: 2px !important;
+    }
+    .navbar .nav-item {
+        margin: 0;
+    }
+}
+
+/* Fix Dropdown Menu Hover Issues */
+.navbar-nav .nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.navbar-nav .nav-item.dropdown .dropdown-menu {
+    display: none;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Ensure Sub-dropdowns Open on Hover */
+.custom-dropdown:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.custom-dropdown .dropdown-menu {
+    display: none;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+/* Hide dropdowns properly */
+.dropdown-menu {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+}
+
+/* Fix Mobile Navbar Height */
+@media (max-width: 640px) {
+    .navbar-nav {
+        max-height: 400px;
+        overflow-y: auto;
+    }
+    .navbar-collapse {
+        max-height: 400px;
+        overflow-y: auto;
+    }
+}
+
+/* Notification Badge */
+.notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Custom Dropdown Fix for OUR SERVICES and Submenu */
+.custom-dropdown-wrapper  {
+    position: relative;
+}
+
+.custom-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgba(255, 255, 255, 0.9); /* semi-transparent */
+    border: 1px solid rgba(200, 200, 200, 0.6);
+    border-radius: 10px; /* rounded corners */
+    padding: 10px 0;
+    z-index: 2000;
+    min-width: 220px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left; /* ensures content aligns left */
+}
+
+.custom-dropdown .dropdown-item {
+    padding: 8px 16px;
+    cursor: pointer;
+    color: #000;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    white-space: nowrap;
+    border-radius: 8px; /* rounded item hover */
+    justify-content: space-between; /* keeps arrow (→) right-aligned */
+    text-align: left;
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background-color: #ffc100;
+    color: #000;
+}
+
+/* Sub-dropdown for Business Consulting */
+.custom-sub-dropdown {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: rgba(255, 255, 255, 0.9); /* same transparent white */
+    border: 1px solid rgba(200, 200, 200, 0.6);
+    border-radius: 10px;
+    padding: 10px 0;
+    z-index: 2001;
+    min-width: 250px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+/* ✅ Mobile dropdown responsive fix */
+@media (max-width: 992px) {
+    .custom-dropdown,
+    .custom-sub-dropdown {
+      position: static !important;
+      background-color: rgba(255, 255, 255, 0.9);
+      border: none;
+      border-radius: 10px;
+      padding: 10px;
+      box-shadow: none;
+      width: 100%;
+      backdrop-filter: none;
+    }
+  
+    .custom-dropdown .dropdown-item,
+    .custom-sub-dropdown .dropdown-item {
+      padding: 10px;
+      border-radius: 6px;
+      font-size: 14px;
+      text-align: left;
+      white-space: normal;
+    }
+  
+    .navbar-nav .dropdown-menu {
+      position: static !important;
+      float: none;
+      width: 100%;
+      margin-top: 0;
+      background-color: transparent;
+      box-shadow: none;
+    }
+  
+    .navbar-nav .nav-item.dropdown:hover .dropdown-menu,
+    .custom-dropdown:hover .dropdown-menu {
+      display: none;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+  
+    .dropdown-menu {
+      display: block !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      pointer-events: auto !important;
+    }
+  
+    .dropdown-toggle::after {
+      float: right;
+      margin-left: 5px;
+    }
+  }
+
+  custom-dropdown-wrapper:hover .custom-dropdown {
+    display: block;
+  }

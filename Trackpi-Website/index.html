@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ✅ Single Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    
+    <!-- ✅ Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- ✅ Consolidated Google Fonts - Single Request -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Urbanist:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- title -->
+    <!-- <title>Trackpi | Business Consulting Company in Kochi, Kerala</title> -->
+    <!-- ✅ Meta Description -->
+    <!-- <meta name="description" content="Trackpi is a leading business consulting company in Kochi, Kerala. We offer strategic consulting, growth solutions, risk management, and more." /> -->
+    <!-- ✅ Canonical -->
+    <!-- <link rel="canonical" href="https://www.trackpi.in/" /> -->
+    <!-- ✅ Robots -->
+    <!-- <meta name="robots" content="index, follow" /> -->
+    <!-- ✅ Open Graph -->
+    <!-- <meta property="og:title" content="Trackpi | Business Consulting firm in Kochi, Kerala" /> -->
+    <meta property="og:description" content="Looking to grow your business in Kerala? Contact Trackpi for expert strategies and management consulting services." />
+    <!-- <meta property="og:image" content="https://trackpi.in/images/og-home.jpg" /> -->
+    <!-- <meta property="og:url" content="https://www.trackpi.in/" />
+    <meta property="og:type" content="website" /> -->
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L2H2MHMDWQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-L2H2MHMDWQ');
+    </script>
+    
+    <!-- ✅ Inline Critical CSS -->
+    <style>
+      body {
+        background: rgba(255, 245, 194, 0.2);
+        font-family: 'Inter', sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+      }
+      
+      /* Critical loading styles */
+      #root {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      /* Prevent layout shift during font loading */
+      * {
+        font-display: swap;
+      }
+      
+      /* Loading spinner for better UX */
+      .loading {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+
+    <!-- ✅ Defer Loading of Main CSS -->
+    <link rel="stylesheet" href="/assets/index-DRZv9rG1.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+
+    <!-- ✅ Load Bootstrap CSS Asynchronously -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+
+    <!-- ✅ Preload LCP Image -->
+    <link rel="preload" as="image" href="/uploads/optimized-image.webp" type="image/webp" />
+
+    <!-- ✅ Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.ico" />
+
+  </head>
+
+  <body class="bg-[rgba(255,245,194,0.2)]">
+    <div id="root"></div>
+
+    <!-- ✅ Defer Main JavaScript -->
+    <script type="module" src="/src/main.jsx" defer></script>
+
+    <!-- ✅ Defer Bootstrap JavaScript -->
+    <script async src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>

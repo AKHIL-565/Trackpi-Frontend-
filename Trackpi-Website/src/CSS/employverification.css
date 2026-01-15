@@ -1,0 +1,118 @@
+.spinner {
+    border: 4px solid #fde047;
+    border-top: 4px solid black;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+.employ_form_two {
+    display: none;
+}
+@media (max-width: 640px) {
+    .employ_form_one {
+        display: none;
+    }
+
+    .employ_form_two {
+        display: block;
+    }
+}
+.employInput:focus {
+    border: #fde047 !important;
+}
+
+/*captcha*/
+
+
+.captcha-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.captcha-box {
+  border-radius: 6px;
+  /* padding: 10px; */
+  width: 100%;
+  max-width: 200px;
+  margin-bottom: 10px;
+}
+
+.captcha-text {
+  position: relative;
+  overflow: hidden;
+}
+
+.captcha-text::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    linear-gradient(45deg, transparent 65%, rgba(0,0,0,0.05) 70%, transparent 75%),
+    linear-gradient(135deg, transparent 65%, rgba(0,0,0,0.05) 70%, transparent 75%),
+    linear-gradient(225deg, transparent 65%, rgba(0,0,0,0.05) 70%, transparent 75%),
+    linear-gradient(315deg, transparent 65%, rgba(0,0,0,0.05) 70%, transparent 75%);
+  background-size: 4px 4px;
+  pointer-events: none;
+}
+
+.refresh-btn:hover {
+  color: #004080;
+  text-decoration: underline;
+}
+
+.captcha-input {
+  width: 100%;
+  max-width: 200px;
+}
+
+/* Define some animation for loading state */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.spinner {
+  border: 4px solid rgba(255, 193, 0, 0.3);
+  border-radius: 50%;
+  border-top: 4px solid #FFC100;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+/*brocher button */
+@media (max-width: 500px) {
+  .employee_reg_page .brochure-btn{
+      margin-top: 10px;
+  }
+}
+@media (min-width: 768px) {
+  .employee_reg_page .brochure-btn {
+      margin-top: 35px;
+  }
+}
+@media (min-width: 1024px) {
+  .employee_reg_page .brochure-btn {
+      margin-top: 65px;
+  }
+}
+
+
+
+
+

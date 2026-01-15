@@ -1,0 +1,667 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Sofia&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+  
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+* {
+   
+    box-sizing: border-box;
+  }
+
+.font-inter {
+    font-family: "Inter", sans-serif;
+}
+
+.font-urbanist {
+    font-family: "Urbanist", sans-serif;
+}
+
+body,
+html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+    background-color: #fffdf3fb;
+  
+    
+}
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 75px;
+    }
+}
+@media (max-width: 640px) {
+    html {
+        scroll-padding-top: 75px;
+    }
+}
+
+.bg1 {
+    width: 100%;
+    
+    clip-path: polygon(
+        100% 0%,
+        0% 0%,
+        0% 59.79%,
+        1% 60.59%,
+        2% 61.4%,
+        3% 62.24%,
+        4% 63.09%,
+        5% 63.97%,
+        6% 64.85%,
+        7% 65.76%,
+        8% 66.67%,
+        9% 67.6%,
+        10% 68.53%,
+        11% 69.48%,
+        12% 70.42%,
+        13% 71.38%,
+        14% 72.33%,
+        15% 73.28%,
+        16% 74.23%,
+        17% 75.18%,
+        18% 76.12%,
+        19% 77.05%,
+        20% 77.98%,
+        21% 78.89%,
+        22% 79.79%,
+        23% 80.67%,
+        24% 81.54%,
+        25% 82.39%,
+        26% 83.23%,
+        27% 84.04%,
+        28% 84.82%,
+        29% 85.59%,
+        30% 86.32%,
+        31% 87.03%,
+        32% 87.71%,
+        33% 88.36%,
+        34% 88.98%,
+        35% 89.57%,
+        36% 90.13%,
+        37% 90.64%,
+        38% 91.13%,
+        39% 91.58%,
+        40% 91.98%,
+        41% 92.36%,
+        42% 92.69%,
+        43% 92.98%,
+        44% 93.23%,
+        45% 93.45%,
+        46% 93.62%,
+        47% 93.75%,
+        48% 93.84%,
+        49% 93.88%,
+        50% 93.89%,
+        51% 93.85%,
+        52% 93.77%,
+        53% 93.65%,
+        54% 93.49%,
+        55% 93.28%,
+        56% 93.04%,
+        57% 92.75%,
+        58% 92.43%,
+        59% 92.06%,
+        60% 91.66%,
+        61% 91.22%,
+        62% 90.75%,
+        63% 90.24%,
+        64% 89.69%,
+        65% 89.11%,
+        66% 88.49%,
+        67% 87.85%,
+        68% 87.17%,
+        69% 86.47%,
+        70% 85.74%,
+        71% 84.98%,
+        72% 84.2%,
+        73% 83.39%,
+        74% 82.57%,
+        75% 81.72%,
+        76% 80.85%,
+        77% 79.97%,
+        78% 79.08%,
+        79% 78.17%,
+        80% 77.24%,
+        81% 76.31%,
+        82% 75.37%,
+        83% 74.43%,
+        84% 73.48%,
+        85% 72.52%,
+        86% 71.57%,
+        87% 70.62%,
+        88% 69.67%,
+        89% 68.73%,
+        90% 67.79%,
+        91% 66.86%,
+        92% 65.95%,
+        93% 65.04%,
+        94% 64.15%,
+        95% 63.27%,
+        96% 62.41%,
+        97% 61.57%,
+        98% 60.75%,
+        99% 59.96%,
+        100% 59.18%
+    );
+    overflow: visible;
+    position: relative;
+    font-size: 1em;
+}
+
+.bg2 {
+    width: 100%;
+    height: fit-content;
+    clip-path: polygon(
+        100% 100%,
+        0% 100%,
+        0% 2.16%,
+        1% 2.03%,
+        2% 1.89%,
+        3% 1.76%,
+        4% 1.63%,
+        5% 1.51%,
+        6% 1.39%,
+        7% 1.28%,
+        8% 1.17%,
+        9% 1.07%,
+        10% 0.97%,
+        11% 0.88%,
+        12% 0.79%,
+        13% 0.71%,
+        14% 0.63%,
+        15% 0.56%,
+        16% 0.49%,
+        17% 0.43%,
+        18% 0.37%,
+        19% 0.32%,
+        20% 0.28%,
+        21% 0.24%,
+        22% 0.2%,
+        23% 0.17%,
+        24% 0.15%,
+        25% 0.13%,
+        26% 0.12%,
+        27% 0.11%,
+        28% 0.11%,
+        29% 0.12%,
+        30% 0.12%,
+        31% 0.14%,
+        32% 0.16%,
+        33% 0.19%,
+        34% 0.22%,
+        35% 0.26%,
+        36% 0.3%,
+        37% 0.35%,
+        38% 0.4%,
+        39% 0.46%,
+        40% 0.52%,
+        41% 0.59%,
+        42% 0.67%,
+        43% 0.75%,
+        44% 0.83%,
+        45% 0.92%,
+        46% 1.02%,
+        47% 1.12%,
+        48% 1.22%,
+        49% 1.33%,
+        50% 1.44%,
+        51% 1.56%,
+        52% 1.69%,
+        53% 1.82%,
+        54% 1.95%,
+        55% 2.09%,
+        56% 2.23%,
+        57% 2.37%,
+        58% 2.52%,
+        59% 2.68%,
+        60% 2.84%,
+        61% 3%,
+        62% 3.16%,
+        63% 3.33%,
+        64% 3.5%,
+        65% 3.68%,
+        66% 3.86%,
+        67% 4.04%,
+        68% 4.23%,
+        69% 4.42%,
+        70% 4.61%,
+        71% 4.8%,
+        72% 5%,
+        73% 5.2%,
+        74% 5.4%,
+        75% 5.6%,
+        76% 5.81%,
+        77% 6.01%,
+        78% 6.22%,
+        79% 6.43%,
+        80% 6.65%,
+        81% 6.86%,
+        82% 7.08%,
+        83% 7.29%,
+        84% 7.51%,
+        85% 7.73%,
+        86% 7.95%,
+        87% 8.17%,
+        88% 8.39%,
+        89% 8.61%,
+        90% 8.83%,
+        91% 9.05%,
+        92% 9.27%,
+        93% 9.49%,
+        94% 9.71%,
+        95% 9.93%,
+        96% 10.15%,
+        97% 10.36%,
+        98% 10.58%,
+        99% 10.8%,
+        100% 11.01%
+    );
+    overflow: visible;
+    position: relative;
+    font-size: 1em;
+}
+.shadow-bottom {
+    position: relative;
+    background: transparent;
+}
+
+.shadow-bottom::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    box-shadow: 0px 10px 10px rgb(22 21 21 / 20%);
+    z-index: -1;
+}
+.bg3 {
+    width: 100%;
+    height: fit-content;
+    clip-path: polygon(
+        100% 100%,
+        0% 100%,
+        0% 17.14%,
+        1% 17.13%,
+        2% 17.1%,
+        3% 17.04%,
+        4% 16.96%,
+        5% 16.86%,
+        6% 16.74%,
+        7% 16.6%,
+        8% 16.44%,
+        9% 16.25%,
+        10% 16.05%,
+        11% 15.83%,
+        12% 15.59%,
+        13% 15.34%,
+        14% 15.07%,
+        15% 14.79%,
+        16% 14.49%,
+        17% 14.18%,
+        18% 13.86%,
+        19% 13.53%,
+        20% 13.19%,
+        21% 12.85%,
+        22% 12.5%,
+        23% 12.14%,
+        24% 11.79%,
+        25% 11.43%,
+        26% 11.07%,
+        27% 10.71%,
+        28% 10.36%,
+        29% 10.01%,
+        30% 9.66%,
+        31% 9.33%,
+        32% 9%,
+        33% 8.68%,
+        34% 8.37%,
+        35% 8.07%,
+        36% 7.79%,
+        37% 7.52%,
+        38% 7.26%,
+        39% 7.03%,
+        40% 6.81%,
+        41% 6.6%,
+        42% 6.42%,
+        43% 6.26%,
+        44% 6.12%,
+        45% 5.99%,
+        46% 5.89%,
+        47% 5.82%,
+        48% 5.76%,
+        49% 5.73%,
+        50% 5.71%,
+        51% 5.73%,
+        52% 5.76%,
+        53% 5.82%,
+        54% 5.89%,
+        55% 5.99%,
+        56% 6.12%,
+        57% 6.26%,
+        58% 6.42%,
+        59% 6.6%,
+        60% 6.81%,
+        61% 7.03%,
+        62% 7.26%,
+        63% 7.52%,
+        64% 7.79%,
+        65% 8.07%,
+        66% 8.37%,
+        67% 8.68%,
+        68% 9%,
+        69% 9.33%,
+        70% 9.66%,
+        71% 10.01%,
+        72% 10.36%,
+        73% 10.71%,
+        74% 11.07%,
+        75% 11.43%,
+        76% 11.79%,
+        77% 12.14%,
+        78% 12.5%,
+        79% 12.85%,
+        80% 13.19%,
+        81% 13.53%,
+        82% 13.86%,
+        83% 14.18%,
+        84% 14.49%,
+        85% 14.79%,
+        86% 15.07%,
+        87% 15.34%,
+        88% 15.59%,
+        89% 15.83%,
+        90% 16.05%,
+        91% 16.25%,
+        92% 16.44%,
+        93% 16.6%,
+        94% 16.74%,
+        95% 16.86%,
+        96% 16.96%,
+        97% 17.04%,
+        98% 17.1%,
+        99% 17.13%,
+        100% 17.14%
+    );
+    overflow: visible;
+    position: relative;
+    font-size: 1em;
+}
+
+.bgg11 {
+    width: 100%;
+    height: fit-content;
+    clip-path: polygon(
+        100% 100%,
+        0% 100%,
+        0% 2.16%,
+        1% 2.03%,
+        2% 1.89%,
+        3% 1.76%,
+        4% 1.63%,
+        5% 1.51%,
+        6% 1.39%,
+        7% 1.28%,
+        8% 1.17%,
+        9% 1.07%,
+        10% 0.97%,
+        11% 0.88%,
+        12% 0.79%,
+        13% 0.71%,
+        14% 0.63%,
+        15% 0.56%,
+        16% 0.49%,
+        17% 0.43%,
+        18% 0.37%,
+        19% 0.32%,
+        20% 0.28%,
+        21% 0.24%,
+        22% 0.2%,
+        23% 0.17%,
+        24% 0.15%,
+        25% 0.13%,
+        26% 0.12%,
+        27% 0.11%,
+        28% 0.11%,
+        29% 0.12%,
+        30% 0.12%,
+        31% 0.14%,
+        32% 0.16%,
+        33% 0.19%,
+        34% 0.22%,
+        35% 0.26%,
+        36% 0.3%,
+        37% 0.35%,
+        38% 0.4%,
+        39% 0.46%,
+        40% 0.52%,
+        41% 0.59%,
+        42% 0.67%,
+        43% 0.75%,
+        44% 0.83%,
+        45% 0.92%,
+        46% 1.02%,
+        47% 1.12%,
+        48% 1.22%,
+        49% 1.33%,
+        50% 1.44%,
+        51% 1.56%,
+        52% 1.69%,
+        53% 1.82%,
+        54% 1.95%,
+        55% 2.09%,
+        56% 2.23%,
+        57% 2.37%,
+        58% 2.52%,
+        59% 2.68%,
+        60% 2.84%,
+        61% 3%,
+        62% 3.16%,
+        63% 3.33%,
+        64% 3.5%,
+        65% 3.68%,
+        66% 3.86%,
+        67% 4.04%,
+        68% 4.23%,
+        69% 4.42%,
+        70% 4.61%,
+        71% 4.8%,
+        72% 5%,
+        73% 5.2%,
+        74% 5.4%,
+        75% 5.6%,
+        76% 5.81%,
+        77% 6.01%,
+        78% 6.22%,
+        79% 6.43%,
+        80% 6.65%,
+        81% 6.86%,
+        82% 7.08%,
+        83% 7.29%,
+        84% 7.51%,
+        85% 7.73%,
+        86% 7.95%,
+        87% 8.17%,
+        88% 8.39%,
+        89% 8.61%,
+        90% 8.83%,
+        91% 9.05%,
+        92% 9.27%,
+        93% 9.49%,
+        94% 9.71%,
+        95% 9.93%,
+        96% 10.15%,
+        97% 10.36%,
+        98% 10.58%,
+        99% 10.8%,
+        100% 11.01%
+    );
+    overflow: visible;
+    position: relative;
+    font-size: 1em;
+}
+
+.connect-text-Color {
+    color: rgb(245, 158, 11);
+}
+
+.personnelimg1 {
+    position: relative;
+    height: 200px;
+    width: 270px;
+    margin: 20px auto;
+    z-index: 1;
+}
+
+.team-img {
+    filter: grayscale(100%);
+    transition: all 0.3s ease-in-out;
+}
+.team-img:hover {
+    filter: grayscale(0%);
+}
+.ff {
+    border: 1px solid #ffc100 !important;
+    border-radius: 20px !important;
+}
+
+.connect-text-Color {
+    color: rgb(245, 158, 11);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #f3f3f3;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #e4be03;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+}
+
+.custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #e4be03 #f3f3f3;
+}
+
+.border-black {
+    border-color: none !important;
+}
+
+.animate-scroll > * {
+    flex-shrink: 0;
+}
+@media (max-width: 640px) {
+    .custom-file-label {
+        font-size: 12px;
+        padding: 0.5rem;
+    }
+    .mediaUploadDiv {
+        align-items: center;
+    }
+    .learnMore {
+        display: none;
+    }
+}
+@media (max-width: 344px) {
+    .custom-file-label {
+        font-size: 12px;
+        padding: 0.5rem;
+    }
+    .mediaUploadDiv {
+        align-items: normal;
+    }
+    .learnMore {
+        display: none;
+    }
+}
+
+tbody tr:nth-child(even),
+tbody tr:nth-child(odd) {
+    border-color: transparent !important;
+}
+
+tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.custom-table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+.custom-table th,
+.custom-table td {
+    border-right: 1px solid #939393;
+    text-align: center;
+}
+
+.custom-table th:last-child,
+.custom-table td:last-child {
+    border-right: none;
+}
+
+.custom-table thead th {
+    border-bottom: 1px solid #939393;
+}
+
+.custom-table tbody tr {
+    background-color: transparent !important;
+}
+
+.custom-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.btnBorder {
+    border: 1px solid #ff9d00 !important;
+}
+.place::placeholder {
+    color: rgba(0, 0, 0, 0.985) !important;
+}
+
+input[type="radio"] {
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 0.5px solid #0a0a0a;
+    border-radius: 50%;
+    outline: none;
+    cursor: pointer;
+}
+
+input[type="radio"]:checked {
+    background-color: #0a0a0a;
+}
+
+@media (max-width: 640px) {
+    .place::placeholder {
+        font-size: 12px;
+    }
+    input[type="radio"] {
+        width: 1rem;
+        height: 1rem;
+    }
+}
+
+/* body {
+    background-color: #deaf12; 
+} */
+
+
+
+

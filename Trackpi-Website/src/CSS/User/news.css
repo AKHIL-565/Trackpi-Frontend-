@@ -1,0 +1,28 @@
+@media (min-width: 2000px) {
+    .news-main{
+        padding: 1vw;
+    }
+    .news-card-main{
+        padding: 2.5vw;
+    }
+}
+@media (max-width:449px ) and (min-width:200px ) {
+    .news-main{
+        padding: 6vw;
+    }
+}
+@media (max-width: 1023px) {
+     .nav-button{
+    scale: .7 !important;
+    }
+}
+@media (max-width:449px ) and (min-width:400px ) {
+    .news-card-main{
+        padding: 0 2rem;
+    }
+}
+@media (max-width: 639px) {
+     .nav-button{
+    display: none;
+    }
+}

@@ -1,0 +1,19 @@
+@media (max-width: 640px) {
+    .pad {
+        height: auto;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .feed {
+        line-height: normal;
+    }
+}
+canvas {
+    max-width: 100%;
+    height: auto;
+}
+@media (max-width: 1024px) and (min-width: 640px) {
+    .pad {
+        padding: 80px;
+    }
+}

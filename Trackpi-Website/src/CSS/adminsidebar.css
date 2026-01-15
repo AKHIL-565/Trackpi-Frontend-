@@ -1,0 +1,50 @@
+.adminsidebarMain,
+.adminsidebarMain li {
+    background-color: #fff;
+}
+.tabSideMain::-webkit-scrollbar {
+    display: none;
+}
+.tabSideMain {
+    border-right: #0a0a0a33 2px solid;
+    width: 300px;
+    max-height: max-content;
+    min-height: 100vh;
+    overflow-y: scroll;
+    gap: 30px;
+}
+
+.tab-item {
+    transition: background-color 0.3s, font-weight 0.1s;
+    font-weight: 500;
+}
+
+.tab-item:hover {
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+}
+.active-tab,
+.active-tab:hover {
+    background-color: #ff9d00;
+    border-radius: 15px;
+    color: white;
+    font-weight: bold;
+}
+.secondDivAdminsidebar {
+    min-height: 80vh;
+    gap: 40px;
+}
+.adminHeader {
+    width: calc(100vw - 300px);
+    height: 80px;
+}
+.adminInput input {
+    border: 0.5px solid #0a0a0a;
+    border-radius: 30px;
+    width: 330px;
+    height: 40px;
+    padding: 8px 12px 8px 20px;
+    font-size: 14px;
+    outline: 0;
+}

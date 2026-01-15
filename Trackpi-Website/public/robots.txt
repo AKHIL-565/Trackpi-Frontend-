@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+
+
+
+Disallow:/create
+
+# Ensure search engines can crawl JS, CSS, and images
+Allow: /*.js$
+Allow: /*.css$
+Allow: /*.jpg$
+Allow: /*.png$
+Allow: /*.svg$
+Allow: /*.gif$
+Allow: /*.webp$
+
+# Sitemap link
+Sitemap: https://trackpi.in/sitemap.xml
